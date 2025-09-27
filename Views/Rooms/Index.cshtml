@@ -1,0 +1,46 @@
+@{
+    ViewData["Title"] = "Rooms";
+}
+
+<h2>Available Rooms</h2>
+
+<p>Room list will appear here. (Add logic to fetch from DB)</p>
+
+<table border="1" cellpadding="5" cellspacing="0">
+    <thead>
+        <tr>
+            <th>Room ID</th>
+            <th>Room Name</th>
+            <th>Type</th>
+            <th>Price</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Deluxe Room</td>
+            <td>Single</td>
+            <td>₹2000</td>
+            <td>Available</td>
+            <td><a href="/Booking/Book?roomId=1">Book</a></td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Executive Room</td>
+            <td>Double</td>
+            <td>₹3500</td>
+            <td>Available</td>
+            <td><a href="/Booking/Book?roomId=2">Book</a></td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Suite</td>
+            <td>Double</td>
+            <td>₹5000</td>
+            <td>Booked</td>
+            <td><a href="/Booking/Book?roomId=3">Book</a></td>
+        </tr>
+    </tbody>
+</table>

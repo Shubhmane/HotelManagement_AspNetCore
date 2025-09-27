@@ -1,0 +1,26 @@
+@model HotelManagement.Models.Room
+
+
+@{
+    ViewData["Title"] = "Book Room";
+}
+
+<h2>Book Room: @Model.Name</h2>
+
+<p><strong>Type:</strong> @Model.Type</p>
+<p><strong>Price:</strong> ₹@Model.Price</p>
+<p><strong>Status:</strong> @(Model.IsBooked ? "Booked" : "Available")</p>
+
+@if (!Model.IsBooked)
+{
+    <form method="post" action="/Booking/Book?roomId=@Model.Id">
+        <label>Customer Name:</label>
+        <input type="text" name="customerName" required />
+        <br /><br />
+        <button type="submit">Confirm Booking</button>
+    </form>
+}
+else
+{
+    <p>This room is already booked and cannot be booked again.</p>
+}
